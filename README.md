@@ -187,3 +187,12 @@ rule-providers:
     path: ./ruleset/lancidr.mrs
     interval: 86400
 ```
+
+---
+
+## 配套工具
+
+如果你同时在维护多个机场订阅、节点筛选重命名和策略组，不想手写维护整份 Mihomo YAML，可以搭配 [mihomo-sub](https://github.com/CRThu/mihomo-sub) 使用：
+
+- Docker 一键部署，纯 YAML 零数据库（避免将原始订阅链接交给第三方在线转换服务）；
+- 内置本仓库的 `rule-providers` / `rules` 预设标签，在编辑器里点一下即可带入。
